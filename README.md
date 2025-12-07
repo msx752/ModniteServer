@@ -11,7 +11,7 @@ We ❤️ Fortnite and hope this creates an exciting new experience for the game
 
 ✔️ Reach the lobby
 
-Done by polaris era and rif
+Done by polaris era and rift
 
 ➖ Very good multiplayer support
 
